@@ -1,4 +1,4 @@
-#Hypothesis question
+# Hypothesis question
 -Can the resources provided in the data collection 1 files be updated in the DB Justice League with the information collected?
 # Goals and Aims
 - Organize the information for 30 resources that need to be updated or created in the DB Justice League.
