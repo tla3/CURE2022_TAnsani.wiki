@@ -1,12 +1,14 @@
 # Hypothesis 
--Can the resources provided in the data collection 1 files be updated or created in the DB Justice League with the information collected?
+-Can the resources provided in the data collection 1 file be updated or created in the DB Justice League with the information collected?
+# Background and Purpose
+- It's important to update and make the information in these database resources published after 2016 easily accessbile to the scientific comunity with the help of the DB Justice league as many of the valuable tools, databases, and research can be lost over time if not properly updated.
 # Goals and Aims
 - Organize the information for 30 resources that need to be updated or created in the DB Justice League.
 ## Data collection was broken into three different days to explore databases published after 2016: 
 - Two of the days consisted of researching that took 30 minutes to find and complete the correct information for 5 resources that needed updating in the DB Justice league. 
 - The third day consisted of two hours of research to find and complete the correct information to the remaining 20 database sources.
 
-# Method
+# Methods
 - Protocol 2 - Data Collection
 
 # Results & Notes 
