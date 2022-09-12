@@ -1,10 +1,13 @@
 # Goals and Aims
 ## Data collection was broken into three different days to explore databases published after 2016: 
-- Two of the days consisted of researching that took 30 minutes to find and complete the correct information needed to 5 resources that need updating in the DB Justice league. 
-- The third day consisted of two hours of research to find and complete the correct information to the remaining 20 sources.
+- Two of the days consisted of researching that took 30 minutes to find and complete the correct information for 5 resources that needed updating in the DB Justice league. 
+- The third day consisted of two hours of research to find and complete the correct information to the remaining 20 database sources.
 
 # Method
 - Protocol 2 - Data Collection
 
 # Results & Notes
+-
 ## Results & Notes from Days 1-3
+- Through each three days of researching the only issues I ran into was determining which of the acronyms and names for databases were puns. 
+-
