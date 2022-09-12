@@ -7,7 +7,8 @@
 - Protocol 2 - Data Collection
 
 # Results & Notes
--
+- From the resources provided in our data collection excel sheets I ran into only 1 issue while collecting information for the databases. 
+- The source found in row 30 on the excel sheet was the only source that did not work, and failed to provide a redirect. Specifics on this can be found in the excel sheet uploaded to the repository. 
+ 
 ## Results & Notes from Days 1-3
 - Through each three days of researching the only issues I ran into was determining which of the acronyms and names for databases were puns. 
--
