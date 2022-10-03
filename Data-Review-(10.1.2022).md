@@ -1,6 +1,6 @@
 # Hypothesis 
 
-- With this data review we are testing to see if we can organize the data from the 30 databases that was collected from the first 2 data collections with the datasets of 2 random peers.
+- With this data review we are testing to see if we can organize the data from the 30 databases that was collected from the first data collection with the datasets of 2 random peers.
 
 # Background and Purpose
 
@@ -15,7 +15,7 @@
 # Results and Notes
 - I started by harmonizing the data in sections between my own data set, peer 1's data set, and peer 2's data set, starting with the columns titled (resource_name), (previously_published), and (JL_DB_ID).
 
-- Then I went on to make corrections in all 3 data sets in the columns titled (is_a_pun), (current_access), and (available). I did this by adding "False" to data that were not puns, and re arranged the data by making sure all the website links were in the column titled (current_access), and the true and false statements to be under the column (available). 
+- Then I went on to make corrections in all 3 data sets in the columns titled (is_a_pun), (current_access), and (available). I did this by adding "False" to empty data spots that were not puns, and re arranged the data by making sure all the website links were in the column titled (current_access), and the true and false statements to be under the column (available). 
 
 - Lastly I confirmed the data was correct in the final 3 columns titled (Unavailable_message), (available_update_date), and (notes/doubts). By doing this I checked if there was info in either of these columns then cross referenced with the information provided in the dataset to make sure any links that were noted as unavailable did not have any updates,
 
@@ -33,7 +33,10 @@
 - Continuing with the same column of (JL_DB_ID) in Peer 2's data set I saw there was some confusion. There weren't any entries, however in the column that listed the (resource_name) I saw there were Justice League DB ID codes that related to entries that were in fact pulbished before. So, I took the ID's that were wrote into the column titled (resource_name) and put them into the column titled (JL_DB_ID) and wrote the correct name of the resource in it's corresponding column. 
 
 # Information Missing:
-- 
+-  in Peer 1's dataset I began making corrections in the column titled (is_a_pun). For entries that weren't a pun there was an empty space. I simply typed "False" to harmonize the column with my data set and peer 2's dataset. 
+
+- After correcting columns in Peer 2's dataset by putting the correct JL DB ID codes under their appropiate column it left spaces under the resource name blank so I filled in those spaces with the correct titles to the name of the resource data base
+
 
 # Protocol Update Suggestions: 
 - 
