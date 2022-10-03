@@ -7,7 +7,7 @@
 - It's important to conduct data reviews and harmonize research that is done between collaborative partners. This data review will help create uniformity, easy access, and more precise and accurate data results as peers check over each others work and make adjustments anonymously.
 
 # Goals and Aims
-- Synchronize the data between 3 data sets my personal set, and 2 anonymous peers. 
+- Synchronize the data between 3 data sets: my personal set, and 2 anonymous peers. 
 
 # Methods
 - Protocol #4 Data Review
