@@ -1,6 +1,6 @@
 # Hypothesis 
 
-- With this data review we are testing to see if we can organize the data from the 30 databases that were collected with the datasets of 2 random peers.
+- With this data review we are testing to see if we can organize the data from the 30 databases that were collected in the datasets of my own, and 2 random peers files.
 
 # Background and Purpose
 
