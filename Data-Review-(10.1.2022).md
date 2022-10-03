@@ -39,4 +39,4 @@
 
 
 # Protocol Update Suggestions: 
-- Small details could be clarified like if false statements should be used under certain data columns, however I felt this protocol made it clear what data should go under each column, and how a complete data set should look in order to harmonize the datasets between peers. 
+- Small details could be clarified like if false statements should be used in the (JL_DB_ID) data column, however I felt this protocol made it clear what data should go under each column, and how a complete data set should look in order to harmonize the datasets between peers. 
