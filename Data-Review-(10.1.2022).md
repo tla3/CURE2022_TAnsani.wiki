@@ -24,13 +24,13 @@
 
 - Next I saw I had mixed up the data that should be under the columns (current_access) and (available). For instance, I listed the link to the websites in the wrong column and put them in their respective columns to be uniform with the other 2 data sets. 
 
-### Corrections applied in Peer 1 Dataset:
+## Corrections applied in Peer 1 Dataset:
 - Next I made corrections in peer 1's dataset. To harmonize the data with the procedure from the protocol and tutorial I saw the first errors also lied in the same column of (JL_DB_ID). I removed all "False" in that column. 
 
 - Next in Peer 1's dataset I began making corrections in the column titled (is_a_pun). For entries that weren't a pun there was an empty space. I simply typed "False" to harmonize the column with my data set and peer 2's dataset. 
 
-#### Corrections made in Peer 2 Dataset: 
-- Continuing with the same column of (JL_DB_ID) in Peer 2's data set I saw there was some confusion. There weren't any entries, however in the column that listed the (resource_name) I saw there were Justice League DB ID codes that related to entries that were in fact pulbished before. So, I took the ID's that were wrote into the column titled (resource_name) and put them into the column titled (JL_DB_ID) and wrote the correct name of the resource in it's corresponding column. 
+## Corrections made in Peer 2 Dataset: 
+- Continuing with the same column of (JL_DB_ID) in Peer 2's data set I saw there was some confusion. There weren't any entries, however in the column that listed the (resource_name) I saw there were Justice League DB ID codes that related to entries that were in fact published before. So, I took the ID's that were wrote into the column titled (resource_name) and put them into the column titled (JL_DB_ID) and wrote the correct name of the resource in it's corresponding column. 
 
 # Information Missing:
 -  in Peer 1's dataset I began making corrections in the column titled (is_a_pun). For entries that weren't a pun there was an empty space. I simply typed "False" to harmonize the column with my data set and peer 2's dataset. 
