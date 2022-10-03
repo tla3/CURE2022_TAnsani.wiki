@@ -1,6 +1,6 @@
 # Hypothesis 
 
-- With this data review we are testing to see if we can organize the data from the 30 databases that was collected from the first data collection with the datasets of 2 random peers.
+- With this data review we are testing to see if we can organize the data from the 30 databases that were collected with the datasets of 2 random peers.
 
 # Background and Purpose
 
@@ -35,8 +35,8 @@
 # Information Missing:
 -  in Peer 1's dataset I began making corrections in the column titled (is_a_pun). For entries that weren't a pun there was an empty space. I simply typed "False" to harmonize the column with my data set and peer 2's dataset. 
 
-- After correcting columns in Peer 2's dataset by putting the correct JL DB ID codes under their appropiate column it left spaces under the resource name blank so I filled in those spaces with the correct titles to the name of the resource data base
+- After correcting columns in Peer 2's dataset by putting the correct JL DB ID codes under their appropriate column it left spaces under the resource name blank so I filled in those spaces with the correct titles to the name of the resource data base.
 
 
 # Protocol Update Suggestions: 
-- 
+- Small details could be clarified like if false statements should be used under certain data columns, however I felt this protocol made it clear what data should go under each column, and how a complete data set should look in order to harmonize the datasets between peers. 
