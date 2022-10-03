@@ -15,9 +15,11 @@
 # Results and Notes
 
 ## Corrections applied in my own Dataset: 
-- The first corrections I made were in my own data set. First in the column of JL_DB_ID I added "N/A" for databases that did not show up in the JL DB. 
+- The first corrections I made were in my own data set. First in the column of (JL_DB_ID) I added "N/A" for databases that did not show up in the JL DB. I removed all "N/A" from that column.
+- 
 
 ### Corrections applied in Peer 1 Dataset:
-- Next I made corrections in peer 1's dataset. To harmonize the data with the procedure from the protocol and tutorial I saw the first errors also lied in the same column of JL_DB_ID. 
+- Next I made corrections in peer 1's dataset. To harmonize the data with the procedure from the protocol and tutorial I saw the first errors also lied in the same column of (JL_DB_ID). I removed all "False" in that column. 
 
 #### Corrections made in Peer 2 Dataset: 
+- Continuing with the column of (JL_DB_ID) in Peer 2's data set I saw there was some confusion. There weren't any entries, however in the column that listed the (resource_name) I saw there were Justice League DB ID codes that related to entries that were in fact pulbished before. So, I took the ID's that were wrote into the column titled (resource_name) and put them into the column titled (JL_DB_ID) and wrote the correct name of the resource in it's corresponding column. 
