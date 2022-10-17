@@ -20,7 +20,7 @@ Investigate if the popularity of databases (the number of citations of the datab
 **Hypothesis** : One can compare the percentage of how many old databases (published more than 10 years ago) have a very high number of citations.
 (hint: What is the category of databases that should have the most citations?)
 
-**Methods** : This can be done by calculating the percentage of old databases that have a very high number of citations
+**Methods** : This can be done by calculating the percentage of the number of old databases that have a very high number of citations
 
 **Potential visualizations**: One can use a pie chart to visualize one whole proportion between how many databases with a very high number of citations were published more than 10 years ago. 
 
