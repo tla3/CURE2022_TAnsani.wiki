@@ -7,11 +7,13 @@ Investigate if the popularity of databases (the number of citations of the datab
 
 1. How many databases have a very high number of citations (more than 100 citations), a medium range number of citations (100 to 10 citations), low citation number (less than 10 citations), and no citations?
 
-**Hypothesis** : TODO (hint: What do you think is the range of citations for most databases?)
+**Hypothesis** : One can compare the proportion of databases that have a very high number of citations to databases that have medium, low, or no citation numbers. It's anticipated that the higher number of citations impacts the availability of databases. 
 
-**Methods** : TODO
+ (hint: What do you think is the range of citations for most databases?)
 
-**Potential visualizations**: TODO
+**Methods** : One could calculate the number of databases that have a high, medium, low, or zero number of citations, and compare them using a statistical analysis
+
+**Potential visualizations**: One could use a a bar chart to visualize the proportion across the different categories determining the number of times a database has been cited 
 
 2. How many databases with a very high number of citations (more than 100 citations) are old databases (published more than 10 years ago) ?
 
