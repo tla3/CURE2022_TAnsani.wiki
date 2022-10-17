@@ -1,0 +1,43 @@
+# Project 2. Impact of the number of citations on database long term availability
+
+## Research Aim : 
+Investigate if the popularity of databases (the number of citations of the database) impacts the availability of databases.
+
+## Research questions: 
+
+1. How many databases have a very high number of citations (more than 100 citations), a medium range number of citations (100 to 10 citations), low citation number (less than 10 citations), and no citations?
+
+**Hypothesis** : TODO (hint: What do you think is the range of citations for most databases?)
+
+**Methods** : TODO
+
+**Potential visualizations**: TODO
+
+2. How many databases with a very high number of citations (more than 100 citations) are old databases (published more than 10 years ago) ?
+
+**Hypothesis** : TODO (hint: What is the category of databases that should have the most citations?)
+
+**Methods** : TODO
+
+**Potential visualizations**: TODO
+
+3. Are databases with a high or medium number of citations less susceptible to be discontinued than databases with a low or no citations?
+
+**Hypothesis** : TODO
+
+**Methods** : TODO
+
+**Potential visualizations**: TODO
+
+## Dataset description:
+
+2282 entries (1 entry per database). Excluded the Databases never online and the Databases never archived in Wayback Machine.
+
+
+## Variables included:
+- db_id : Unique identifier for the database in JL_DB dataset
+- resource_name : Name of the database
+- first_publication : Date of the first article publication of the database
+- total_citations : Number of citations for the article(s) describing the database
+- available_2022 : TRUE if the database is available online in 2022, FALSE if not
+- last_accessible_year : If the database is not accessible in 2022, date of the last accessible year archived in the wayback machine
