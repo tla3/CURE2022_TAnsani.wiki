@@ -17,15 +17,16 @@ Investigate if the popularity of databases (the number of citations of the datab
 
 2. How many databases with a very high number of citations (more than 100 citations) are old databases (published more than 10 years ago) ?
 
-**Hypothesis** : TODO (hint: What is the category of databases that should have the most citations?)
+**Hypothesis** : One can compare the percentage of how many old databases (published more than 10 years ago) have a very high number of citations.
+(hint: What is the category of databases that should have the most citations?)
 
-**Methods** : TODO
+**Methods** : This can be done by calculating the percentage of old databases have a very high number of citations
 
-**Potential visualizations**: TODO
+**Potential visualizations**: One can use a pie chart to visualize one whole proportion between how many databases with a very high number of citations were published more than 10 years ago. 
 
 3. Are databases with a high or medium number of citations less susceptible to be discontinued than databases with a low or no citations?
 
-**Hypothesis** : TODO
+**Hypothesis** : 
 
 **Methods** : TODO
 
