@@ -7,17 +7,17 @@ Investigate if the popularity of databases (the number of citations of the datab
 
 1. How many databases have a very high number of citations (more than 100 citations), a medium range number of citations (100 to 10 citations), low citation number (less than 10 citations), and no citations?
 
-**Hypothesis** : One can compare the number of databases that have a very high number of citations to databases that have medium, low, or no citation numbers. It's anticipated that the higher and lower number of citations impacts the availability of databases. 
+**Hypothesis** : We can compare the number of databases that have a very high number of citations to databases that have medium, low, or no citation numbers. It's anticipated that the higher and lower number of citations impacts the availability of databases. 
 
  (hint: What do you think is the range of citations for most databases?)
 
-**Methods** : One could calculate the number of databases that have a high, medium, low, or zero number of citations, and compare them using a statistical analysis 
+**Methods** : One could then calculate the number of databases that have a high, medium, low, or zero number of citations, and compare them using a statistical analysis 
 
-**Potential visualizations**: One could use a a bar chart to visualize the proportion across the different ranking categories that details how many databases been cited a certain amount of times
+**Potential visualizations**: A bar chart could be used to visualize the proportion across the different ranking categories that details how many databases been cited a certain amount of times
 
 2. How many databases with a very high number of citations (more than 100 citations) are old databases (published more than 10 years ago) ?
 
-**Hypothesis** : One can compare the percentage of how many old databases (published more than 10 years ago) have a very high number of citations.
+**Hypothesis** : The goal is to try to find the percentage of how many old databases (published more than 10 years ago) have a very high number of citations.
 (hint: What is the category of databases that should have the most citations?)
 
 **Methods** : This can be done by calculating the percentage of the number of old databases that have a very high number of citations
@@ -26,7 +26,7 @@ Investigate if the popularity of databases (the number of citations of the datab
 
 3. Are databases with a high or medium number of citations less susceptible to be discontinued than databases with a low or no citations?
 
-**Hypothesis** : One can compare the availability of databases falling under the category of high and medium number of citations to the availability of databases with low to no citations. 
+**Hypothesis** : We want to explore the availability of databases falling under the category of high and medium number of citations to the availability of databases with low to no citations. 
 
 **Methods** : One can calculate how many databases with a high or medium number of citations were discontinued out of the total number of databases in the high or medium number of citation category. This calculation can be done for how many databases were discontinued with low or no citations out of the total number of databases in the little to no citation category. 
 
