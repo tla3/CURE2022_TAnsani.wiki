@@ -30,6 +30,8 @@ Conclusions and Results: A Bar chart was used to visualize out of the 30 databas
 
 - Please refer to the excel file for the specific formula, function, criteria, and conditions for each number found in each category
 
-Conclusions and Results: A stacked bar chart was used to visualize that out of the 30 databases that had no citations 26 were available and 4 were discontinued. 
+Conclusions and Results: A stacked bar chart was used to visualize that out of the 30 databases that had no citations 26 were available and 4 were discontinued. Out of the 362 databases that had (<10 citations) we see that 272 are available, and 90 are discontinued. While out of the 1148 databases that had (10-100 citations) we see that 613 are available and 530 were discontinued. Lastly, out of the 746 databases that had (>100 citations) we see that 524 databases are available while 222 were discontinued.
+
+
 
 
