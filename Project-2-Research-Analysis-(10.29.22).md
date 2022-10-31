@@ -19,6 +19,12 @@ Protocol 5 Video specifically for the Project 2 Dataset
 - Conclusions and results : A pie chart was used to visualize that there were 30 databases with No citations, there were 362 databases that had <10 citations, approximately 1148 databases had 10-100 citations, and 746 databases had over 100 citations.
 
 2. How many databases with a very high number of citations (more than 100 citations) are old databases (published more than 10 years ago) ?
+- We calculated the number of old and new databases from the total number of databases in the 4 citation categories above.
+- Please refer to the excel file for the specific formula, function and criteria for each category. 
+
+- Conclusions and Results: A Bar chart was used to visualize out of the 30 databases that had no citations 1 was old from before the year 2021 and 29 were newer databases published after in or after 2012.
+- We can see that out of 362 databases that had less than 10 citations, 65 of them were old databases, and 297 databases were newer published in or after the year 2012.
+- 
 
 3. Are databases with a high or medium number of citations less susceptible to be discontinued than databases with a low or no citations?
 
