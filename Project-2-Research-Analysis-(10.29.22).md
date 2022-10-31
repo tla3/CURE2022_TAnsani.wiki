@@ -16,8 +16,7 @@ Protocol 5 Video specifically for the Project 2 Dataset
  =COUNTIFS('2.Project2_Dataset'!D$2:D$2282,">=100")
 
 
-- Conclusions and results :
-- A pie chart was used to visualize that there were 30 databases with No citations, there were 362 databases that had <10 citations, approximately 1148 databases had 10-100 citations, and 746 databases had over 100 citations.
+- Conclusions and results : A pie chart was used to visualize that there were 30 databases with No citations, there were 362 databases that had <10 citations, approximately 1148 databases had 10-100 citations, and 746 databases had over 100 citations.
 
 2. How many databases with a very high number of citations (more than 100 citations) are old databases (published more than 10 years ago) ?
 
