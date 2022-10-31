@@ -25,7 +25,8 @@ Investigate if the popularity of databases (the number of citations of the datab
 
 3. Are databases with a high or medium number of citations less susceptible to be discontinued than databases with a low or no citations?
 
-**Hypothesis** : It's anticipated that databases with no to low citations are more susceptible to being discontinued. 
+**Hypothesis** : It's anticipated that databases with no to low citations are more susceptible to being discontinued.
+ 
 **Methods** : One can calculate how many databases with a high or medium number of citations were discontinued out of the total number of databases in the high or medium number of citation category. This calculation can be done for how many databases were discontinued with low or no citations out of the total number of databases in the little to no citation category. 
 
 **Potential visualizations**: a histogram/ box and whisker plot may be the best to visualize the distribution of 1 variable (# of discontinued databases) across the categories of databases with a high and medium number of citations to databases with low or no citations. 
