@@ -24,7 +24,8 @@ Protocol 5 Video specifically for the Project 2 Dataset
 
 - Conclusions and Results: A Bar chart was used to visualize out of the 30 databases that had no citations 1 was old from before the year 2021 and 29 were newer databases published after in or after 2012.
 - We can see that out of 362 databases that had less than 10 citations, 65 of them were old databases, and 297 databases were newer published in or after the year 2012.
-- 
+- Out of the 1148 databases that had 10-100 citations, 600 were old, and 543 of them were newer databases.
+- Lastly, Out of the 746 databases that had More than 100 citations, 522 were old, and 224 were new. 
 
 3. Are databases with a high or medium number of citations less susceptible to be discontinued than databases with a low or no citations?
 
